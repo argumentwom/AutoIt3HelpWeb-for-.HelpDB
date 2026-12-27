@@ -18,7 +18,7 @@ A fast, offline, dark/buuf/light-themed `.HelpDB` help viewer, SciTE `F1` / `Alt
   - Drag and drop any `.helpdbtr` pack anywhere onto the viewer window — including directly over the open topic pane — to install and switch immediately, with inline editing, delta sharing, and **Clear User Cache** (moves local overrides safely to the Recycle Bin).
 - **1-Click Installer, SciTE Help Engine Switcher & Clean Uninstaller**:
   - `AutoIt3HelpWeb_Scripts(v0.2026.1227.1).zip` extracts cleanly to `Install_AutoIt3HelpWeb.au3` + `files\`.
-  - Runs 1-click setup, compiles locally with your AutoIt3 installation, wires SciTE `F1` / `Alt+F1` / `Ctrl+F1` and `.helpdb` associations, and provides a live 2-radio **SciTE Help Engine** switcher (`AutoIt3HelpWeb (.helpdb)` vs `Stock AutoIt Help (.chm)`, also available standalone via `AHWD_SwapHelpHandler.au3`) plus a clean uninstaller that restores prior SciTE hooks.
+  - Runs 1-click setup directly with your AutoIt3 installation (no compiling required), wires SciTE `F1` / `Alt+F1` / `Ctrl+F1` and `.helpdb` file associations to the scripts, and provides a live 2-radio **SciTE Help Engine** switcher (`AutoIt3HelpWeb (.helpdb)` vs `Stock AutoIt Help (.chm)`, also available standalone via `AHWD_SwapHelpHandler.au3`) plus a clean uninstaller that restores prior SciTE hooks.
 - **Portable or `Program Files` Ready**:
   - Portable installs keep settings right in `Scripts\AutoIt3HelpWeb.ini`; installs under Windows protected folders (`Program Files`, `Program Files (x86)`, `SystemRoot`) or read-only locations automatically store live user settings in `%LOCALAPPDATA%\AutoIt3HelpWeb\AutoIt3HelpWeb.ini`.
 - **Dark / Buuf / Light Themes, Custom Translators & Built-In Docs**:
@@ -28,7 +28,7 @@ A fast, offline, dark/buuf/light-themed `.HelpDB` help viewer, SciTE `F1` / `Alt
 
 - **Script-Only Package — [AutoIt3HelpWeb_Scripts(v0.2026.1227.1).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/AutoIt3HelpWeb_v0.2026.1227.1/AutoIt3HelpWeb_Scripts%28v0.2026.1227.1%29.zip)** (`14,428,010` bytes / `13.76 MB`, `223` files)
   - Extracts cleanly to `AutoIt3HelpWeb\Install_AutoIt3HelpWeb.au3` + `AutoIt3HelpWeb\files\`. Includes all `.au3` sources, bundled `Scripts\include\` UDFs, icons, `HelpDB_Editor.au3`, starter `Translators\`, `136` UI language packs, and all 3 pre-built `.helpdb` books (`AutoIt3_v3.3.18.0.helpdb`, `SciTE4AutoIt3_v4.4.6.helpdb`, `Books\Docs\AutoIt3HelpWeb.helpdb`).
-  - **Note on Compiling**: Pre-compiled `.exe` binaries are not distributed, but everything required to compile `AutoIt3HelpWeb.exe` and `AutoIt3HelpCli.exe` locally with AutoIt (`Aut2Exe`) is included in the zip — `Install_AutoIt3HelpWeb.au3` handles local compilation and setup automatically.
+  - **Runs Directly from Source (No Compiling Required)**: Pre-compiled `.exe` binaries are not distributed and are not needed — `Install_AutoIt3HelpWeb.au3` runs directly through your installed AutoIt3 (including SciTE `F1` and `.helpdb` file associations). If you still prefer standalone `.exe` files, everything needed to compile locally (`--compile-exe` / `Aut2Exe`) is included.
   - SHA-256: `3139EE9EA57B45571668AC72754D5E978BAB77463F4B6C764959184A232B2BF8`
 
 ### Optional Offline AutoIt3 v3.3.18.0 Translation Packs (42 Languages, 150.44 MB Total)
@@ -82,6 +82,6 @@ Click any language link below for a direct download (or browse the [Translations
 
 ### Quick Start
 
-- **1-Click Install & Local Compile**: Extract `AutoIt3HelpWeb_Scripts(v0.2026.1227.1).zip` and run `Install_AutoIt3HelpWeb.au3` to compile locally with your AutoIt3 installation, wire SciTE `F1` / `Alt+F1` / `Ctrl+F1`, and register `.helpdb` file associations.
-- **Manual / Portable Setup**: Copy the contents of `files\` into `<AutoItRoot>\Extras\AutoIt3HelpWeb\` (or any portable folder) and run or compile from there.
+- **1-Click Install**: Extract `AutoIt3HelpWeb_Scripts(v0.2026.1227.1).zip` and run `Install_AutoIt3HelpWeb.au3` to install directly in script mode (no compiling required), wire SciTE `F1` / `Alt+F1` / `Ctrl+F1`, and register `.helpdb` file associations.
+- **Manual / Portable Setup**: Copy the contents of `files\` into `<AutoItRoot>\Extras\AutoIt3HelpWeb\` (or any portable folder) and run directly from there.
 - **Documentation & Support**: See the included `QUICKSTART.md` and `ReadMe.md` — or open **AutoIt3HelpWeb Docs** right inside the viewer — for full CLI, configuration, and translation studio reference. Questions and feedback go in the Support Thread: https://www.autoitscript.com/forum/topic/214038-autoit3helpweb-for-helpdb-support-thread/
