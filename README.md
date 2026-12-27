@@ -35,50 +35,50 @@ A fast, offline, dark/buuf/light-themed `.HelpDB` help viewer, SciTE `F1` / `Alt
 
 Click any language link below for a direct download (or browse the [Translations_AutoIt_v3.3.18.0 folder on GitHub](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/tree/main/Translations_AutoIt_v3.3.18.0)), extract the `.helpdbtr` file, and drag-and-drop it onto the open AutoIt3HelpWeb window (or copy it into your `Translations\` folder). Every zip also includes a localized `HOW_TO_INSTALL.txt`.
 
-| Language | Code | Direct Download | Size |
-| :--- | :---: | :--- | ---: |
-| Arabic | `ar` | [AutoIt3_v3.3.18.0_Arabic_(ar).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Arabic_%28ar%29.zip) | 3.60 MB |
-| Bengali | `bn` | [AutoIt3_v3.3.18.0_Bengali_(bn).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Bengali_%28bn%29.zip) | 3.82 MB |
-| Bulgarian | `bg` | [AutoIt3_v3.3.18.0_Bulgarian_(bg).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Bulgarian_%28bg%29.zip) | 3.81 MB |
-| Chinese (Simplified) | `zh-hans` | [AutoIt3_v3.3.18.0_Chinese_Simplified_(zh-hans).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Chinese_Simplified_%28zh-hans%29.zip) | 3.45 MB |
-| Chinese (Traditional) | `zh-hant` | [AutoIt3_v3.3.18.0_Chinese_Traditional_(zh-hant).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Chinese_Traditional_%28zh-hant%29.zip) | 3.46 MB |
-| Croatian | `hr` | [AutoIt3_v3.3.18.0_Croatian_(hr).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Croatian_%28hr%29.zip) | 3.47 MB |
-| Czech | `cs` | [AutoIt3_v3.3.18.0_Czech_(cs).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Czech_%28cs%29.zip) | 3.53 MB |
-| Danish | `da` | [AutoIt3_v3.3.18.0_Danish_(da).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Danish_%28da%29.zip) | 3.44 MB |
-| Dutch | `nl` | [AutoIt3_v3.3.18.0_Dutch_(nl).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Dutch_%28nl%29.zip) | 3.48 MB |
-| Esperanto | `eo` | [AutoIt3_v3.3.18.0_Esperanto_(eo).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Esperanto_%28eo%29.zip) | 3.42 MB |
-| Estonian | `et` | [AutoIt3_v3.3.18.0_Estonian_(et).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Estonian_%28et%29.zip) | 3.42 MB |
-| Finnish | `fi` | [AutoIt3_v3.3.18.0_Finnish_(fi).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Finnish_%28fi%29.zip) | 3.48 MB |
-| French | `fr` | [AutoIt3_v3.3.18.0_French_(fr).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_French_%28fr%29.zip) | 3.51 MB |
-| German | `de` | [AutoIt3_v3.3.18.0_German_(de).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_German_%28de%29.zip) | 3.55 MB |
-| Greek | `el` | [AutoIt3_v3.3.18.0_Greek_(el).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Greek_%28el%29.zip) | 3.94 MB |
-| Hebrew | `he` | [AutoIt3_v3.3.18.0_Hebrew_(he).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Hebrew_%28he%29.zip) | 3.52 MB |
-| Hindi | `hi` | [AutoIt3_v3.3.18.0_Hindi_(hi).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Hindi_%28hi%29.zip) | 3.84 MB |
-| Hungarian | `hu` | [AutoIt3_v3.3.18.0_Hungarian_(hu).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Hungarian_%28hu%29.zip) | 3.59 MB |
-| Indonesian | `id` | [AutoIt3_v3.3.18.0_Indonesian_(id).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Indonesian_%28id%29.zip) | 3.35 MB |
-| Italian | `it` | [AutoIt3_v3.3.18.0_Italian_(it).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Italian_%28it%29.zip) | 3.45 MB |
-| Japanese | `ja` | [AutoIt3_v3.3.18.0_Japanese_(ja).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Japanese_%28ja%29.zip) | 3.60 MB |
-| Korean | `ko` | [AutoIt3_v3.3.18.0_Korean_(ko).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Korean_%28ko%29.zip) | 3.51 MB |
-| Latin | `la` | [AutoIt3_v3.3.18.0_Latin_(la).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Latin_%28la%29.zip) | 3.43 MB |
-| Latvian | `lv` | [AutoIt3_v3.3.18.0_Latvian_(lv).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Latvian_%28lv%29.zip) | 3.49 MB |
-| Lithuanian | `lt` | [AutoIt3_v3.3.18.0_Lithuanian_(lt).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Lithuanian_%28lt%29.zip) | 3.52 MB |
-| Persian | `fa` | [AutoIt3_v3.3.18.0_Persian_(fa).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Persian_%28fa%29.zip) | 3.68 MB |
-| Polish | `pl` | [AutoIt3_v3.3.18.0_Polish_(pl).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Polish_%28pl%29.zip) | 3.54 MB |
-| Portuguese (Brazil) | `pt-br` | [AutoIt3_v3.3.18.0_Portuguese_Brazil_(pt-br).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Portuguese_Brazil_%28pt-br%29.zip) | 3.46 MB |
-| Romanian | `ro` | [AutoIt3_v3.3.18.0_Romanian_(ro).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Romanian_%28ro%29.zip) | 3.50 MB |
-| Russian | `ru` | [AutoIt3_v3.3.18.0_Russian_(ru).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Russian_%28ru%29.zip) | 3.84 MB |
-| Sanskrit | `sa` | [AutoIt3_v3.3.18.0_Sanskrit_(sa).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Sanskrit_%28sa%29.zip) | 3.89 MB |
-| Serbian | `sr` | [AutoIt3_v3.3.18.0_Serbian_(sr).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Serbian_%28sr%29.zip) | 3.47 MB |
-| Slovenian | `sl` | [AutoIt3_v3.3.18.0_Slovenian_(sl).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Slovenian_%28sl%29.zip) | 3.45 MB |
-| Spanish | `es` | [AutoIt3_v3.3.18.0_Spanish_(es).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Spanish_%28es%29.zip) | 3.47 MB |
-| Swedish | `sv` | [AutoIt3_v3.3.18.0_Swedish_(sv).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Swedish_%28sv%29.zip) | 3.43 MB |
-| Tamil | `ta` | [AutoIt3_v3.3.18.0_Tamil_(ta).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Tamil_%28ta%29.zip) | 3.89 MB |
-| Telugu | `te` | [AutoIt3_v3.3.18.0_Telugu_(te).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Telugu_%28te%29.zip) | 3.88 MB |
-| Thai | `th` | [AutoIt3_v3.3.18.0_Thai_(th).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Thai_%28th%29.zip) | 3.73 MB |
-| Turkish | `tr` | [AutoIt3_v3.3.18.0_Turkish_(tr).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Turkish_%28tr%29.zip) | 3.48 MB |
-| Ukrainian | `uk` | [AutoIt3_v3.3.18.0_Ukrainian_(uk).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Ukrainian_%28uk%29.zip) | 3.81 MB |
-| Urdu | `ur` | [AutoIt3_v3.3.18.0_Urdu_(ur).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Urdu_%28ur%29.zip) | 3.71 MB |
-| Vietnamese | `vi` | [AutoIt3_v3.3.18.0_Vietnamese_(vi).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Vietnamese_%28vi%29.zip) | 3.50 MB |
+| Language | Code | Direct Download |
+| :--- | :---: | :--- |
+| Arabic — العربية | `ar` | [AutoIt3_v3.3.18.0_Arabic_(ar).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Arabic_%28ar%29.zip) |
+| Bengali — বাংলা | `bn` | [AutoIt3_v3.3.18.0_Bengali_(bn).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Bengali_%28bn%29.zip) |
+| Bulgarian — Български | `bg` | [AutoIt3_v3.3.18.0_Bulgarian_(bg).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Bulgarian_%28bg%29.zip) |
+| Chinese (Simplified) — 简体中文 | `zh-hans` | [AutoIt3_v3.3.18.0_Chinese_Simplified_(zh-hans).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Chinese_Simplified_%28zh-hans%29.zip) |
+| Chinese (Traditional) — 繁體中文 | `zh-hant` | [AutoIt3_v3.3.18.0_Chinese_Traditional_(zh-hant).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Chinese_Traditional_%28zh-hant%29.zip) |
+| Croatian — Hrvatski | `hr` | [AutoIt3_v3.3.18.0_Croatian_(hr).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Croatian_%28hr%29.zip) |
+| Czech — Čeština | `cs` | [AutoIt3_v3.3.18.0_Czech_(cs).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Czech_%28cs%29.zip) |
+| Danish — Dansk | `da` | [AutoIt3_v3.3.18.0_Danish_(da).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Danish_%28da%29.zip) |
+| Dutch — Nederlands | `nl` | [AutoIt3_v3.3.18.0_Dutch_(nl).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Dutch_%28nl%29.zip) |
+| Esperanto | `eo` | [AutoIt3_v3.3.18.0_Esperanto_(eo).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Esperanto_%28eo%29.zip) |
+| Estonian — Eesti | `et` | [AutoIt3_v3.3.18.0_Estonian_(et).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Estonian_%28et%29.zip) |
+| Finnish — Suomi | `fi` | [AutoIt3_v3.3.18.0_Finnish_(fi).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Finnish_%28fi%29.zip) |
+| French — Français | `fr` | [AutoIt3_v3.3.18.0_French_(fr).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_French_%28fr%29.zip) |
+| German — Deutsch | `de` | [AutoIt3_v3.3.18.0_German_(de).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_German_%28de%29.zip) |
+| Greek — Ελληνικά | `el` | [AutoIt3_v3.3.18.0_Greek_(el).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Greek_%28el%29.zip) |
+| Hebrew — עברית | `he` | [AutoIt3_v3.3.18.0_Hebrew_(he).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Hebrew_%28he%29.zip) |
+| Hindi — हिन्दी | `hi` | [AutoIt3_v3.3.18.0_Hindi_(hi).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Hindi_%28hi%29.zip) |
+| Hungarian — Magyar | `hu` | [AutoIt3_v3.3.18.0_Hungarian_(hu).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Hungarian_%28hu%29.zip) |
+| Indonesian — Bahasa Indonesia | `id` | [AutoIt3_v3.3.18.0_Indonesian_(id).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Indonesian_%28id%29.zip) |
+| Italian — Italiano | `it` | [AutoIt3_v3.3.18.0_Italian_(it).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Italian_%28it%29.zip) |
+| Japanese — 日本語 | `ja` | [AutoIt3_v3.3.18.0_Japanese_(ja).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Japanese_%28ja%29.zip) |
+| Korean — 한국어 | `ko` | [AutoIt3_v3.3.18.0_Korean_(ko).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Korean_%28ko%29.zip) |
+| Latin — Latina | `la` | [AutoIt3_v3.3.18.0_Latin_(la).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Latin_%28la%29.zip) |
+| Latvian — Latviešu | `lv` | [AutoIt3_v3.3.18.0_Latvian_(lv).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Latvian_%28lv%29.zip) |
+| Lithuanian — Lietuvių | `lt` | [AutoIt3_v3.3.18.0_Lithuanian_(lt).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Lithuanian_%28lt%29.zip) |
+| Persian — فارسی | `fa` | [AutoIt3_v3.3.18.0_Persian_(fa).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Persian_%28fa%29.zip) |
+| Polish — Polski | `pl` | [AutoIt3_v3.3.18.0_Polish_(pl).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Polish_%28pl%29.zip) |
+| Portuguese (Brazil) — Português (Brasil) | `pt-br` | [AutoIt3_v3.3.18.0_Portuguese_Brazil_(pt-br).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Portuguese_Brazil_%28pt-br%29.zip) |
+| Romanian — Română | `ro` | [AutoIt3_v3.3.18.0_Romanian_(ro).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Romanian_%28ro%29.zip) |
+| Russian — Русский | `ru` | [AutoIt3_v3.3.18.0_Russian_(ru).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Russian_%28ru%29.zip) |
+| Sanskrit — संस्कृतम् | `sa` | [AutoIt3_v3.3.18.0_Sanskrit_(sa).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Sanskrit_%28sa%29.zip) |
+| Serbian — Srpski / Српски | `sr` | [AutoIt3_v3.3.18.0_Serbian_(sr).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Serbian_%28sr%29.zip) |
+| Slovenian — Slovenščina | `sl` | [AutoIt3_v3.3.18.0_Slovenian_(sl).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Slovenian_%28sl%29.zip) |
+| Spanish — Español | `es` | [AutoIt3_v3.3.18.0_Spanish_(es).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Spanish_%28es%29.zip) |
+| Swedish — Svenska | `sv` | [AutoIt3_v3.3.18.0_Swedish_(sv).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Swedish_%28sv%29.zip) |
+| Tamil — தமிழ் | `ta` | [AutoIt3_v3.3.18.0_Tamil_(ta).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Tamil_%28ta%29.zip) |
+| Telugu — తెలుగు | `te` | [AutoIt3_v3.3.18.0_Telugu_(te).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Telugu_%28te%29.zip) |
+| Thai — ไทย | `th` | [AutoIt3_v3.3.18.0_Thai_(th).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Thai_%28th%29.zip) |
+| Turkish — Türkçe | `tr` | [AutoIt3_v3.3.18.0_Turkish_(tr).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Turkish_%28tr%29.zip) |
+| Ukrainian — Українська | `uk` | [AutoIt3_v3.3.18.0_Ukrainian_(uk).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Ukrainian_%28uk%29.zip) |
+| Urdu — اردو | `ur` | [AutoIt3_v3.3.18.0_Urdu_(ur).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Urdu_%28ur%29.zip) |
+| Vietnamese — Tiếng Việt | `vi` | [AutoIt3_v3.3.18.0_Vietnamese_(vi).zip](https://github.com/argumentwom/AutoIt3HelpWeb-for-.HelpDB/raw/main/Translations_AutoIt_v3.3.18.0/AutoIt3_v3.3.18.0_Vietnamese_%28vi%29.zip) |
 
 ### Quick Start
 
